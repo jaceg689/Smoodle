@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smoodle AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #10121c;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 25px;
+      background: #202438;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #8b7cff;
+    }
+
+    .chat {
+      padding: 25px;
+    }
+
+    input {
+      padding: 15px;
+      width: 70%;
+      border-radius: 12px;
+      border: none;
+    }
+
+    button {
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      background: #8b7cff;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Smoodle AI</h1>
+  <p>Your personal AI assistant.</p>
+</header>
+
+<div class="chat">
+  <h2>Hey! I'm Smoodle 👋</h2>
+  <p>What can I help you with today?</p>
+
+  <input id="message" placeholder="Talk to Smoodle...">
+  <button onclick="sendMessage()">Send</button>
+
+  <p id="response"></p>
+</div>
+
+<script>
+function sendMessage() {
+  const message = document.getElementById("message").value;
+
+  document.getElementById("response").innerText =
+    "You said: " + message;
+}
+</script>
+
+</body>
+</html>
